@@ -142,4 +142,11 @@ export const ApiEndpoints = {
     NOTIFICATIONS_USER: (userId: number) => `${BASE_URL}/notifications/user/${userId}`,
     NOTIFICATION_MARK_READ: (notificationId: number) => `${BASE_URL}/notifications/${notificationId}/read`,
 
+    //ANALYTICS / REPORTS
+    ANALYTICS_DISPATCH_SUMMARY: `${BASE_URL}/analytics/dispatch-summary`,
+    ANALYTICS_DEPOT_REVENUE: `${BASE_URL}/analytics/depot-revenue`,
+    ANALYTICS_MAINTENANCE_TRENDS: `${BASE_URL}/analytics/maintenance-trends`,
+    ANALYTICS_FLEET_PERFORMANCE: `${BASE_URL}/analytics/fleet-performance`,
+    ANALYTICS_INCIDENT_DISTRIBUTION: `${BASE_URL}/analytics/incident-distribution`,
+
 } as const;
